@@ -20,11 +20,9 @@ Cette application est un projet de laboratoire Android demontrant l'utilisation 
 3. Cliquer sur STOPPER SERVICE pour arreter et reinitialiser.
 
 ## Demo Video
-Placez votre video de demonstration ici :
+
+https://github.com/user-attachments/assets/21e5769c-31c7-4b5b-94a7-8de8e7aec926
 
 
 
----
-Auteur : CHARRAJ Mouad (ZERO-XR7)
-Cours : Developpement Mobile Android
 
